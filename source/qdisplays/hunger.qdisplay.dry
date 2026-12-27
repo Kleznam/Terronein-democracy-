@@ -1,0 +1,6 @@
+
+(..0) none
+(0..3) low
+(3..6) moderate
+(6..10) high
+(10..) severe
