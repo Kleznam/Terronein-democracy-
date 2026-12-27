@@ -596,3 +596,44 @@ table {
     text-decoration: underline;
     text-decoration-style: dotted;
 }
+/* === Custom Start Menu Graphic Buttons === */
+body:has(#custom-start-menu) .choices {
+    list-style: none;
+    padding: 0;
+    margin: 12px 0 0 0;
+}
+
+body:has(#custom-start-menu) .choices li {
+    background: linear-gradient(135deg, #8b1e1e 0%, #4d0d0d 100%);
+    border: 2px solid #d4af37;
+    border-radius: 10px;
+    margin: 10px 0;
+    padding: 12px 16px;
+    text-align: center;
+    font-size: 1.1em;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    color: #fff8e7;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+    transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+    cursor: pointer;
+}
+
+body:has(#custom-start-menu) .choices li a {
+    color: #fff8e7;
+    text-decoration: none;
+    display: block;
+    width: 100%;
+}
+
+body:has(#custom-start-menu) .choices li:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.35);
+    filter: brightness(1.12);
+}
+
+/* Optional: make the "Start game" button stand out in a different color (e.g. blue/gold) */
+body:has(#custom-start-menu) .choices li:first-child {
+    background: linear-gradient(135deg, #1b4f8c 0%, #0e2d54 100%);
+    font-size: 1.2em;
+}
