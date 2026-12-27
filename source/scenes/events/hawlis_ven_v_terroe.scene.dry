@@ -5,7 +5,7 @@ view-if: (year = 1928 and month >= 3) or year > 1928
 tags: event
 max-visits: 1
 priority: 2
-face-image: img/istockphoto-2191777008-612x612.jpg
+img src: img/istockphoto-2191777008-612x612.jpg
 
 = Hawlis ven v Terroe
 
