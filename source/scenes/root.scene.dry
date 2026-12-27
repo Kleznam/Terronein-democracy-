@@ -3,11 +3,12 @@ new-page: true
 go-to: post_event if started = 1; start_menu if started = 0
 
 @start_menu
-<div id="custom-start-menu"></div>
 new-page: true
 go-to: start_menu_2
 
-= Social Democracy: An Alternate History
+= Terronein Democracy 
+
+<div id="custom-start-menu"></div>
 
 @start_menu_2
 
