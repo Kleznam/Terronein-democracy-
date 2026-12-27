@@ -1,0 +1,29 @@
+title: Hawlis ven v Terroe
+subtitle: A landmark civil rights case reaches the courts.
+new-page: true
+view-if: (year = 1928 and month >= 3) or year > 1928
+tags: event
+max-visits: 1
+priority: 2
+face-image: img/hawlis_ven.jpg
+
+= Hawlis ven v Terroe
+
+Hawlis ven has sued a local administration, demanding that he be recognized as having the same rights as any other Terronein citizen.
+
+- @favor_hawlis: The court rules in favour of Hawlis ven.
+- @favor_terroe: The court rules in favour of Terroe.
+
+@favor_hawlis
+on-arrival: {!
+// Add any stat changes you want here, for example:
+// Q.pro_republic += 3;
+!}
+
+The court rules in favour of Hawlis ven, affirming his equal rights under the law.
+
+@favor_terroe
+choose-if: 0 = 1
+unavailable-subtitle: The court is too conservative.
+
+The court rules in favour of Terroe, upholding the local administration's decision.
