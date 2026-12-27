@@ -3,6 +3,7 @@ new-page: true
 go-to: post_event if started = 1; start_menu if started = 0
 
 @start_menu
+<div id="custom-start-menu"></div>
 new-page: true
 go-to: start_menu_2
 
