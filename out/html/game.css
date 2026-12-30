@@ -596,12 +596,49 @@ table {
     text-decoration: underline;
     text-decoration-style: dotted;
 }
-/* === Custom Image-Sliced Start Menu Buttons === */
+/* === Custom Ship Start Screen & Sliced Forest Buttons === */
+#content:has(#custom-start-menu),
+*:has(> #custom-start-menu) {
+    background-image: url('img/Untitled1386_20261230212155.png') !important;
+    background-size: cover !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+    padding: 22px 18px 28px 18px !important;
+    border-radius: 8px !important;
+}
+
+.start-title-wrap {
+    width: 100%;
+    margin-bottom: 24px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 900;
+    font-size: clamp(22px, 6.2vw, 38px);
+    line-height: 1.15;
+    letter-spacing: 1px;
+    text-shadow:
+        -1.5px -1.5px 0 #ffffff,
+         1.5px -1.5px 0 #ffffff,
+        -1.5px  1.5px 0 #ffffff,
+         1.5px  1.5px 0 #ffffff,
+         0 3px 8px rgba(0, 0, 0, 0.45);
+}
+
+.start-title-top {
+    text-align: left;
+}
+
+.start-title-bottom {
+    text-align: right;
+    margin-top: 4px;
+}
+
+/* Center the 3 forest buttons inside the ship scene */
 body:has(#custom-start-menu) #choices,
 body:has(#custom-start-menu) .choices {
     list-style: none !important;
     padding: 0 !important;
-    margin: 14px 0 0 0 !important;
+    max-width: 78% !important;
+    margin: 18px auto 0 auto !important;
     border: none !important;
     background: transparent !important;
 }
@@ -618,9 +655,9 @@ body:has(#custom-start-menu) .choices li {
     margin: 10px 0 !important;
     padding: 13px 16px !important;
     text-align: center !important;
-    font-size: 1.15em !important;
+    font-size: 1.1em !important;
     font-weight: bold !important;
-    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.25) !important;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.35) !important;
     cursor: pointer !important;
     transition: filter 0.15s ease, transform 0.15s ease !important;
 }
