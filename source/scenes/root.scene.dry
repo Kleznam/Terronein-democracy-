@@ -6,9 +6,11 @@ go-to: post_event if started = 1; start_menu if started = 0
 new-page: true
 go-to: start_menu_2
 
-= Terronein Democracy 
-
 <div id="custom-start-menu"></div>
+<div class="start-title-wrap">
+  <div class="start-title-top"><span style="color:#f2dc5d;">A TERR</span><span style="color:#a34eb8;">ONE</span><span style="color:#fff4f7;">IN</span></div>
+  <div class="start-title-bottom"><span style="color:#a34eb8;">DEM</span><span style="color:#fff4f7;">OC</span><span style="color:#f2dc5d;">RACY</span></div>
+</div>
 
 @start_menu_2
 
