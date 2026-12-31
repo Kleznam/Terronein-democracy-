@@ -1,8 +1,8 @@
 
 # faction strength
 
-(0..10) weak
-(10..25) moderate
-(25..40) strong
-(40..60) very strong
-(60..) dominant
+(..15) weak
+(15..32) moderate
+(32..52) strong
+(52..70) very strong
+(70..) dominant
