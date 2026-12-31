@@ -112,8 +112,6 @@ Q.army_strength_disp = Math.round(Q.army_strength || 0);
 <img src="img/IMG_20261231_055729.jpg" style="width: 100%; max-width: 100%; height: auto; display: block; margin-top: 15px; border: 3px solid #6B4423; border-radius: 6px; box-sizing: border-box; box-shadow: 0 2px 6px rgba(0,0,0,0.25);">
 
 @polls
-
-@polls
 on-arrival: {!
 Q.pro_republic_disp = Math.round(Q.pro_republic);
 Q.nationalism_disp = Math.round(Q.nationalism);
