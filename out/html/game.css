@@ -596,14 +596,13 @@ table {
     text-decoration: underline;
     text-decoration-style: dotted;
 }
-/* === Full-Screen Custom Ship Start Screen & Sliced Forest Buttons === */
+/* === Full-Screen Custom Start Screen & Sliced Forest Buttons === */
 body:has(#custom-start-menu) {
     margin: 0 !important;
     min-height: 100vh !important;
     background: transparent !important;
 }
 
-/* Full-screen ship painting placed cleanly behind the buttons */
 body:has(#custom-start-menu)::before {
     content: "" !important;
     position: fixed !important;
@@ -611,15 +610,15 @@ body:has(#custom-start-menu)::before {
     left: 0 !important;
     width: 100vw !important;
     height: 100vh !important;
-    background-image: url('img/Untitled1386_20261230212155.png') !important;
-    background-size: 100% 100% !important;
+    background-image: url('img/IMG_20261231_021133.jpg') !important;
+    background-size: cover !important;
     background-position: center center !important;
     background-repeat: no-repeat !important;
     z-index: 0 !important;
     pointer-events: none !important;
 }
 
-/* Hide the top title, "by Autumn Chen", Library/Save/Load/Options, Status box, and old bg layers on Start screen */
+/* Hide top title, "by Autumn Chen", Library/Save/Load/Options, Status box, and old bg layers on Start screen */
 body:has(#custom-start-menu) header,
 body:has(#custom-start-menu) #header,
 body:has(#custom-start-menu) #header-links,
@@ -630,7 +629,6 @@ body:has(#custom-start-menu) #bg2 {
     display: none !important;
 }
 
-/* Make all page containers transparent and sit above the ship painting */
 body:has(#custom-start-menu) > *:not(script):not(style) {
     position: relative !important;
     z-index: 1 !important;
@@ -650,11 +648,32 @@ body:has(#custom-start-menu) main {
     box-shadow: none !important;
 }
 
-/* Position the 3 forest buttons below the ship's title text */
 body:has(#custom-start-menu) #content {
-    padding-top: 44vh !important;
+    padding-top: 28px !important;
 }
 
+/* Big "Terronein / Democracy" title with no white outline */
+.start-title-wrap {
+    width: 100%;
+    margin-bottom: 18vh;
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 900;
+    font-size: clamp(34px, 9.5vw, 56px);
+    line-height: 1.15;
+    letter-spacing: 1px;
+    text-shadow: 0 3px 10px rgba(0, 0, 0, 0.35);
+}
+
+.start-title-top {
+    text-align: left;
+}
+
+.start-title-bottom {
+    text-align: right;
+    margin-top: 10px;
+}
+
+/* Center the 3 forest buttons below the title */
 body:has(#custom-start-menu) #choices,
 body:has(#custom-start-menu) .choices {
     list-style: none !important;
