@@ -12,6 +12,10 @@ Q.economic_growth_2 = '0';
 if (Q.economic_growth) {
     Q.economic_growth_2 = Q.economic_growth.toFixed(1);
 }
+Q.agricultural_growth_2 = '0.0';
+if (Q.agricultural_growth !== undefined) {
+    Q.agricultural_growth_2 = Q.agricultural_growth.toFixed(1);
+}
 !}
 
 = Status
@@ -34,6 +38,8 @@ House control: [? if house_control = "TPP" : <span style="color: #EDC618;">TPP</
 
 House seats: {!<span style="color: #EDC618;">TPP</span>!} ([+ tpp_house +]) {!<span style="color: #D41B46;">PSU</span>!} ([+ psu_house +]) {!<span style="color: #B25CB9;">Radikali</span>!} ([+ radikali_house +]) {!<span style="color: #B37740;">GRP</span>!} ([+ grp_house +]) Independents ([+ other_house +])
 
+Supreme Court: [+ supreme_court +]
+
 [? if spd_in_government = 1 : Budget: [+ budget +] ?]
 
 Next election: [+ next_election_month : month +] [+ next_election_year +]
@@ -45,6 +51,10 @@ Inflation: [+ inflation_2 +]%
 [? if black_thursday_seen = 1 : Unemployment: [+ unemployed_2 +]% ?]
 
 Economic growth: [+ economic_growth_2 +]%
+
+Agricultural growth: [+ agricultural_growth_2 +]%
+
+Women's suffrage: [+ womens_suffrage +]
 
 # = Public Opinion
 
