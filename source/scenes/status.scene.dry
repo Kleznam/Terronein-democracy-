@@ -26,6 +26,8 @@ Resources available: [+ resources +]
 
 Internal dissent: [+ dissent_percent : dissent +]
 
+PSU stance: [? if psu_stance = "reform" : <span style="color: #385DD7;">Reform</span>?][? if psu_stance = "revolution" : <span style="color: #CC0000;">Revolution</span>?]
+
 = Government
 
 President: [? if president = "Pierre" : <span style="color: #EDC618;">Pierre</span>?][? if president != "Pierre" : [+ president +]?] ([? if president_party = "TPP" : <span style="color: #EDC618;">TPP</span>?][? if president_party = "PSU" : <span style="color: #D41B46;">PSU</span>?][? if president_party = "GRP" : <span style="color: #B37740;">GRP</span>?][? if president_party = "Radikali" : <span style="color: #B25CB9;">Radikali</span>?])
@@ -62,7 +64,7 @@ Women's suffrage: [+ womens_suffrage +]
 
 = Inter-party Relations
 
-{!<span style="color: #D41B46;">PSU</span>!}: [+ psu_relation : relationships +]<br>{!<span style="color: #D41B46;">PSU</span>!} stance: [? if psu_stance = "reform" : <span style="color: #385DD7;">Reform</span>?][? if psu_stance = "revolution" : <span style="color: #CC0000;">Revolution</span>?]
+{!<span style="color: #D41B46;">PSU</span>!}: [+ psu_relation : relationships +] {!<span style="color: #D41B46;">PSU</span>!} 
 
 {!<span style="color: #B25CB9;">Radikali</span>!}: [+ radikali_relation : relationships +]
 
