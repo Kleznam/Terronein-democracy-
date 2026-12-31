@@ -456,6 +456,16 @@ Q.conservatives_strength = 35;  // strong
 Q.conservatives_dissent = 0;    // very low
 Q.nationalists_strength = 20;   // moderate
 Q.nationalists_dissent = 0;     // very low
+// Paramilitaries (in thousands)
+Q.red_guard_strength = 100;
+Q.red_guard_militarization = 0.18;  // Low
+
+// Official forces (in thousands)
+Q.police_strength = 120;
+Q.police_state = 0.35;              // Medium-low
+Q.army_strength = 450;
+Q.army_state = 0.55;                // Medium
+Q.army_reform = "Reactionary";
 // starting chancellor: Wilhelm Marx
 Q.chancellor = "Marx";
 Q.chancellor_party = 'Z';
