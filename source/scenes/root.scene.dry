@@ -7,6 +7,10 @@ new-page: true
 go-to: start_menu_2
 
 <div id="custom-start-menu"></div>
+<div class="start-title-wrap">
+  <div class="start-title-top"><span style="color:#f2dc5d;">Terr</span><span style="color:#a34eb8;">one</span><span style="color:#fff4f7;">in</span></div>
+  <div class="start-title-bottom"><span style="color:#a34eb8;">Dem</span><span style="color:#fff4f7;">oc</span><span style="color:#f2dc5d;">racy</span></div>
+</div>
 
 @start_menu_2
 
