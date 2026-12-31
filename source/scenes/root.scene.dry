@@ -443,28 +443,28 @@ Q.supreme_court = "conservative";
 Q.agricultural_growth = 1.0;
 Q.womens_suffrage = "not passed";
 // Inter-party & extraparty relations
-Q.grp_relation = 60;      // warm
-Q.psu_relation = 0;       // hostile
-Q.radikali_relation = 0;  // hostile
+Q.grp_relation = 60;     
+Q.psu_relation = 0;       
+Q.radikali_relation = 0;  
 Q.wl_formed = 0;          // 0 = hidden at start, 1 = visible after event
-Q.wl_relation = 20;       // cold
+Q.wl_relation = 20;       
 
 // Internal factions of the TPP
-Q.business_strength = 20;       // moderate
-Q.business_dissent = 10;        // low
-Q.conservatives_strength = 35;  // strong
-Q.conservatives_dissent = 0;    // very low
-Q.nationalists_strength = 20;   // moderate
-Q.nationalists_dissent = 0;     // very low
+Q.business_strength = 20;      
+Q.business_dissent = 10;       
+Q.conservatives_strength = 35; 
+Q.conservatives_dissent = 0;   
+Q.nationalists_strength = 20;  
+Q.nationalists_dissent = 0;    
 // Paramilitaries (in thousands)
 Q.red_guard_strength = 100;
 Q.red_guard_militarization = 0.18;  // Low
 
 // Official forces (in thousands)
 Q.police_strength = 120;
-Q.police_state = 0.35;              // Medium-low
+Q.police_status = 0.35;              // Medium-low
 Q.army_strength = 450;
-Q.army_state = 0.55;                // Medium
+Q.army_status = 0.55;                // Medium
 Q.army_reform = "Reactionary";
 // starting chancellor: Wilhelm Marx
 Q.chancellor = "Marx";
