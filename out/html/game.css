@@ -598,34 +598,63 @@ table {
 }
 /* === Full-Screen Custom Ship Start Screen & Sliced Forest Buttons === */
 body:has(#custom-start-menu) {
+    margin: 0 !important;
+    min-height: 100vh !important;
+    background: transparent !important;
+}
+
+/* Full-screen ship painting placed cleanly behind the buttons */
+body:has(#custom-start-menu)::before {
+    content: "" !important;
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100vw !important;
+    height: 100vh !important;
     background-image: url('img/Untitled1386_20261230212155.png') !important;
     background-size: 100% 100% !important;
     background-position: center center !important;
     background-repeat: no-repeat !important;
-    min-height: 100vh !important;
-    margin: 0 !important;
+    z-index: 0 !important;
+    pointer-events: none !important;
 }
 
-/* Hide the Status box (Reichstag, Economics, Food, etc.) on the Start screen only */
+/* Hide the top title, "by Autumn Chen", Library/Save/Load/Options, Status box, and old bg layers on Start screen */
+body:has(#custom-start-menu) header,
+body:has(#custom-start-menu) #header,
+body:has(#custom-start-menu) #header-links,
 body:has(#custom-start-menu) #stats_sidebar,
-body:has(#custom-start-menu) .stats {
+body:has(#custom-start-menu) .stats,
+body:has(#custom-start-menu) #bg1,
+body:has(#custom-start-menu) #bg2 {
     display: none !important;
 }
 
-/* Remove the beige card box on the Start screen and push buttons below the ship title */
-body:has(#custom-start-menu) #page,
-body:has(#custom-start-menu) #content {
+/* Make all page containers transparent and sit above the ship painting */
+body:has(#custom-start-menu) > *:not(script):not(style) {
+    position: relative !important;
+    z-index: 1 !important;
     background: transparent !important;
+    background-color: transparent !important;
+    background-image: none !important;
+}
+
+body:has(#custom-start-menu) #page,
+body:has(#custom-start-menu) #mid_panel,
+body:has(#custom-start-menu) #content,
+body:has(#custom-start-menu) main {
+    background: transparent !important;
+    background-color: transparent !important;
     background-image: none !important;
     border: none !important;
     box-shadow: none !important;
 }
 
+/* Position the 3 forest buttons below the ship's title text */
 body:has(#custom-start-menu) #content {
-    padding-top: 38vh !important;
+    padding-top: 44vh !important;
 }
 
-/* Center the 3 forest buttons */
 body:has(#custom-start-menu) #choices,
 body:has(#custom-start-menu) .choices {
     list-style: none !important;
