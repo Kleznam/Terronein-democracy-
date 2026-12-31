@@ -1,8 +1,8 @@
 
 # faction strength
 
-(..15) weak
-(15..32) moderate
-(32..52) strong
-(52..70) very strong
-(70..) dominant
+(..15) <span style="color: #B53F45;">weak</span>
+(15..32) <span style="color: #EF4750;">moderate</span>
+(32..52) <span style="color: #EFBC47;">strong</span>
+(52..70) <span style="color: #60EF47;">very strong</span>
+(70..) <span style="color: #42B53E;">dominant</span>
