@@ -62,11 +62,12 @@ Women's suffrage: [+ womens_suffrage +]
 
 = Inter-party Relations
 
-{!<span style="color: #B37740;">GRP</span>!}: [+ grp_relation : relationships +]
-
 {!<span style="color: #D41B46;">PSU</span>!}: [+ psu_relation : relationships +]<br>{!<span style="color: #D41B46;">PSU</span>!} stance: [? if psu_stance = "reform" : <span style="color: #385DD7;">Reform</span>?][? if psu_stance = "revolution" : <span style="color: #CC0000;">Revolution</span>?]
 
 {!<span style="color: #B25CB9;">Radikali</span>!}: [+ radikali_relation : relationships +]
+
+{!<span style="color: #B37740;">GRP</span>!}: [+ grp_relation : relationships +]
+
 
 [? if wl_formed = 1 : <h1>Extraparty Relations</h1> ?]
 
