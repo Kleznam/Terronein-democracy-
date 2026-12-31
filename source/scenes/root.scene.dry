@@ -442,6 +442,20 @@ Q.other_house = 3;
 Q.supreme_court = "conservative";
 Q.agricultural_growth = 1.0;
 Q.womens_suffrage = "not passed";
+// Inter-party & extraparty relations
+Q.grp_relation = 60;      // warm
+Q.psu_relation = 0;       // hostile
+Q.radikali_relation = 0;  // hostile
+Q.wl_formed = 0;          // 0 = hidden at start, 1 = visible after event
+Q.wl_relation = 20;       // cold
+
+// Internal factions of the TPP
+Q.business_strength = 20;       // moderate
+Q.business_dissent = 10;        // low
+Q.conservatives_strength = 35;  // strong
+Q.conservatives_dissent = 0;    // very low
+Q.nationalists_strength = 20;   // moderate
+Q.nationalists_dissent = 0;     // very low
 // starting chancellor: Wilhelm Marx
 Q.chancellor = "Marx";
 Q.chancellor_party = 'Z';
