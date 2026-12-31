@@ -24,7 +24,7 @@ on-arrival: {!
 Q.started = 1;
 // time elapsed (in months)
 Q.time = 1;
-Q.year = 1928;
+Q.year = 1583;
 Q.month = 1;
 // how many actions have been taken this month?
 Q.month_actions = 0;
@@ -54,8 +54,8 @@ Q.hindenburg_enabled = 0;
 
 
 // party resources
-Q.starting_resources = 2;
-Q.resources = 2;
+Q.starting_resources = 4;
+Q.resources = 4;
 // party dues - fundraising income
 Q.starting_dues = 2;
 Q.dues = 2;
@@ -424,7 +424,21 @@ Q.economic_records = [];
 
 
 // State of the government
-Q.president = "Hindenburg";
+Q.president = "Pierre";
+Q.president_party = "TPP";
+Q.senate_control = "TPP";
+Q.tpp_senate = 25;
+Q.psu_senate = 12;
+Q.grp_senate = 0;
+Q.radikali_senate = 1;
+Q.other_senate = 2;
+
+Q.house_control = "TPP";
+Q.tpp_house = 69;
+Q.psu_house = 51;
+Q.radikali_house = 7;
+Q.grp_house = 5;
+Q.other_house = 3;
 // starting chancellor: Wilhelm Marx
 Q.chancellor = "Marx";
 Q.chancellor_party = 'Z';
@@ -598,7 +612,7 @@ Q.n_elections = 0;
 Q.no_majority_elections = 0;
 // elections are not on a timer, but rather there is an indicator for whether you're in an electoral cycle.
 Q.in_election = 1;
-Q.next_election_year = 1928;
+Q.next_election_year = June 1585;
 Q.next_election_month = 5;
 Q.next_election_time = 5;
 // government affairs timers
@@ -731,7 +745,7 @@ audio: shuffle music/1928_1930/FruhlingsliedMendelssohn.mp3 music/1928_1930/AUF_
 new-page: true
 go-to: main if hand_size == 3; main.main_easy if hand_size == 4
 
-= 1928
+= 1583
 
 It is a bright time for German democracy. After a period of struggle, inflation is finally under control, and the economy is expanding steadily. In foreign policy, we have reached agreements with the Western powers and the Soviet Union that might make genuine peace a reality. 
 
