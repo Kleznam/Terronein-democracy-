@@ -91,21 +91,21 @@ Q.army_strength_disp = Math.round(Q.army_strength || 0);
 
 = Paramilitaries
 
-Red guard strength: [+ red_guard_strength_disp +]K
+{!<span style="color: #A42E2A;">Red brigade</span>!} strength: [+ red_guard_strength_disp +]K
 
-Red guard militarization: [+ red_guard_militarization : militancy +]
+{!<span style="color: #A42E2A;">Red brigade</span>!} militarization: [+ red_guard_militarization : militancy +]
 
 = Official Forces
 
-Police strength: [+ police_strength_disp +]K
+{!<span style="color: #3541B4;">Police</span>!} strength: [+ police_strength_disp +]K
 
-Police state: [+ police_state : militancy +]
+{!<span style="color: #3541B4;">Police</span>!} status: [+ police_state : militancy +]
 
-Army strength: [+ army_strength_disp +]K
+{!<span style="color: #2EAA5E;">Army</span>!} strength: [+ army_strength_disp +]K
 
-Army state: [+ army_state : militancy +]
+{!<span style="color: #2EAA5E;">Army</span>!} status: [+ army_state : militancy +]
 
-Army reform: [+ army_reform +]
+{!<span style="color: #2EAA5E;">Army</span>!} reform: [+ army_reform +]
 
 @polls
 on-arrival: {!
