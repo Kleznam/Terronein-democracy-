@@ -24,15 +24,15 @@ Internal dissent: [+ dissent_percent : dissent +]
 
 = Government
 
-President: [? if president = "Pierre" : <span style="color: #EAD549;">Pierre</span>?][? if president != "Pierre" : [+ president +]?] ([? if president_party = "TPP" : <span style="color: #EAD549;">TPP</span>?][? if president_party = "PSU" : <span style="color: #D41B46;">PSU</span>?][? if president_party = "GRP" : <span style="color: #A06C42;">GRP</span>?][? if president_party = "Radikali" : <span style="color: #B25CB9;">Radikali</span>?])
+President: [? if president = "Pierre" : <span style="color: #EDC618;">Pierre</span>?][? if president != "Pierre" : [+ president +]?] ([? if president_party = "TPP" : <span style="color: #EDC618;">TPP</span>?][? if president_party = "PSU" : <span style="color: #D41B46;">PSU</span>?][? if president_party = "GRP" : <span style="color: #B37740;">GRP</span>?][? if president_party = "Radikali" : <span style="color: #B25CB9;">Radikali</span>?])
 
-Senate control: [? if senate_control = "TPP" : <span style="color: #EAD549;">TPP</span>?][? if senate_control = "PSU" : <span style="color: #D41B46;">PSU</span>?][? if senate_control = "GRP" : <span style="color: #A06C42;">GRP</span>?][? if senate_control = "Radikali" : <span style="color: #B25CB9;">Radikali</span>?]
+Senate control: [? if senate_control = "TPP" : <span style="color: #EDC618;">TPP</span>?][? if senate_control = "PSU" : <span style="color: #D41B46;">PSU</span>?][? if senate_control = "GRP" : <span style="color: #B37740;">GRP</span>?][? if senate_control = "Radikali" : <span style="color: #B25CB9;">Radikali</span>?]
 
-Senate seats: {!<span style="color: #EAD549;">TPP</span>!} ([+ tpp_senate +]) {!<span style="color: #D41B46;">PSU</span>!} ([+ psu_senate +]) {!<span style="color: #A06C42;">GRP</span>!} ([+ grp_senate +]) {!<span style="color: #B25CB9;">Radikali</span>!} ([+ radikali_senate +]) independents/others ([+ other_senate +])
+Senate seats: {!<span style="color: #EDC618;">TPP</span>!} ([+ tpp_senate +]) {!<span style="color: #D41B46;">PSU</span>!} ([+ psu_senate +]) {!<span style="color: #B37740;">GRP</span>!} ([+ grp_senate +]) {!<span style="color: #B25CB9;">Radikali</span>!} ([+ radikali_senate +]) independents/others ([+ other_senate +])
 
-House control: [? if house_control = "TPP" : <span style="color: #EAD549;">TPP</span>?][? if house_control = "PSU" : <span style="color: #D41B46;">PSU</span>?][? if house_control = "GRP" : <span style="color: #A06C42;">GRP</span>?][? if house_control = "Radikali" : <span style="color: #B25CB9;">Radikali</span>?]
+House control: [? if house_control = "TPP" : <span style="color: #EDC618;">TPP</span>?][? if house_control = "PSU" : <span style="color: #D41B46;">PSU</span>?][? if house_control = "GRP" : <span style="color: #B37740;">GRP</span>?][? if house_control = "Radikali" : <span style="color: #B25CB9;">Radikali</span>?]
 
-House seats: {!<span style="color: #EAD549;">TPP</span>!} ([+ tpp_house +]) {!<span style="color: #D41B46;">PSU</span>!} ([+ psu_house +]) {!<span style="color: #B25CB9;">Radikali</span>!} ([+ radikali_house +]) {!<span style="color: #A06C42;">GRP</span>!} ([+ grp_house +]) Independents ([+ other_house +])
+House seats: {!<span style="color: #EDC618;">TPP</span>!} ([+ tpp_house +]) {!<span style="color: #D41B46;">PSU</span>!} ([+ psu_house +]) {!<span style="color: #B25CB9;">Radikali</span>!} ([+ radikali_house +]) {!<span style="color: #B37740;">GRP</span>!} ([+ grp_house +]) Independents ([+ other_house +])
 
 [? if spd_in_government = 1 : Budget: [+ budget +] ?]
 
