@@ -1,8 +1,8 @@
 
 # party faction dissent
 
-(..4.999) <span style="color: #42B53E;">very low</span>
-(4.999..14.999) <span style="color: #60EF47;">low</span>
-(14.999..30.999) <span style="color: #EFBC47;">medium</span>
-(30.999..49.999) <span style="color: #EF4750;">high</span>
-(49.999..) <span style="color: #B53F45;">very high</span>
+(..4.999) <span style="color: #219A0B;">very low</span>
+(4.999..14.999) <span style="color: #32D416;">low</span>
+(14.999..30.999) <span style="color: #D4B416;">medium</span>
+(30.999..49.999) <span style="color: #D41619;">high</span>
+(49.999..) <span style="color: #9A0F0B;">very high</span>
