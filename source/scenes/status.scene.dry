@@ -102,11 +102,11 @@ Q.army_strength_disp = Math.round(Q.army_strength || 0);
 
 {!<span style="color: #3541B4;">Police</span>!} status: [+ police_state : militancy +]
 
-{!<span style="color: #2EAA5E;">Army</span>!} strength: [+ army_strength_disp +]K
+{!<span style="color: #3B8748;">Army</span>!} strength: [+ army_strength_disp +]K
 
-{!<span style="color: #2EAA5E;">Army</span>!} status: [+ army_state : militancy +]
+{!<span style="color: #3B8748;">Army</span>!} status: [+ army_state : militancy +]
 
-{!<span style="color: #2EAA5E;">Army</span>!} reform: [+ army_reform +]
+{!<span style="color: #3B8748;">Army</span>!} reform: [+ army_reform +]
 
 =Map of Terroe and it's colonial territories 
 
